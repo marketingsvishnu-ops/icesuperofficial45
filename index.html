@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -20,9 +22,13 @@ body {
     font-family: 'Montserrat', sans-serif;
 
     background:
-    linear-gradient(120deg,rgba(3,12,30,.85),rgba(0,0,0,.55)),
-    url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=2000')
-    center/cover fixed no-repeat;
+    linear-gradient(
+        120deg,
+        rgba(3,8,20,.82),
+        rgba(0,0,0,.58)
+    ),
+    url('https://images.unsplash.com/photo-1596838132731-3301c3fd4317?q=80&w=2000')
+    center center / cover fixed no-repeat;
 
     display: flex;
     justify-content: center;
@@ -41,14 +47,16 @@ body {
     padding: 45px 35px;
     text-align: center;
 
-    background: rgba(8,20,40,.80);
+    background: rgba(8,20,40,.82);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
 
-    border: 1px solid rgba(255,255,255,.18);
+    border: 1px solid rgba(255,196,0,.25);
     border-radius: 25px;
 
-    box-shadow: 0 25px 80px rgba(0,0,0,.5);
+    box-shadow:
+    0 25px 80px rgba(0,0,0,.65),
+    0 0 35px rgba(255,196,0,.12);
 
     animation: appear .8s ease;
 }
@@ -71,7 +79,7 @@ body {
     font-weight: 900;
     letter-spacing: 5px;
     color: #fff;
-    text-shadow: 0 0 25px rgba(255,196,0,.35);
+    text-shadow: 0 0 25px rgba(255,196,0,.45);
 }
 
 .brand span {
@@ -84,6 +92,7 @@ body {
     margin: 15px auto 25px;
     background: linear-gradient(90deg,#ffc400,#fff);
     border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255,196,0,.5);
 }
 
 /* CONTENT */
@@ -116,7 +125,7 @@ h1 {
     padding: 17px 10px;
     border-radius: 13px;
     background: rgba(255,255,255,.07);
-    border: 1px solid rgba(255,255,255,.10);
+    border: 1px solid rgba(255,196,0,.15);
     color: #fff;
     font-size: 13px;
     font-weight: 600;
@@ -178,7 +187,7 @@ h1 {
     font-size: 22px;
 }
 
-/* CLICKABLE MASTER BADGE */
+/* MASTER BADGE */
 
 .master-badge {
     display: inline-block;
@@ -294,14 +303,12 @@ h1 {
 
 <main class="main-card">
 
-    <!-- BRAND -->
     <div class="brand">
         ICE <span>SUPER</span>
     </div>
 
     <div class="brand-line"></div>
 
-    <!-- HEADING -->
     <h1>Welcome to ICE SUPER</h1>
 
     <p class="subtitle">
@@ -311,7 +318,6 @@ h1 {
         support you need.
     </p>
 
-    <!-- FEATURES -->
     <div class="features">
 
         <div class="feature">
@@ -336,12 +342,9 @@ h1 {
 
     </div>
 
-    <!-- WHATSAPP + MASTER BADGE -->
-
     <div class="action-row">
 
-        <!-- WHATSAPP BUTTON -->
-        <a href=" https://wa.me/447777361250"
+        <a href="https://wa.me/447777361250"
            class="whatsapp-btn"
            target="_blank"
            rel="noopener noreferrer">
@@ -351,8 +354,7 @@ h1 {
 
         </a>
 
-        <!-- CLICKABLE MASTER BADGE -->
-        <a href=" https://wa.me/447777361250"
+        <a href="https://wa.me/447777361250"
            class="master-badge"
            target="_blank"
            rel="noopener noreferrer">
@@ -365,14 +367,10 @@ h1 {
 
     </div>
 
-    <!-- SUPPORT TEXT -->
-
     <p class="note">
         Have questions? Connect with our team
         directly on WhatsApp for more information.
     </p>
-
-    <!-- FOOTER -->
 
     <div class="footer">
         © 2026 ICE SUPER | ALL RIGHTS RESERVED
@@ -382,4 +380,3 @@ h1 {
 
 </body>
 </html>
-```
